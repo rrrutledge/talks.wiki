@@ -18,7 +18,9 @@ They will like the idea of InnerSource in theory, but in practice they have neve
 
 # Time
 
-90min
+Up to 90min.
+* Up to 60min presented content.
+* Up to 30min questions.
 
 # Abstract
 
