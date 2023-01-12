@@ -9,7 +9,9 @@ _What is the title of your content?_
 # Target Audience
 
 WellSky Engineers and Engineering Leaders.
-They will like the idea of InnerSource in theory, but in practice they have never seen it work and it sounds like too much effort in the short run to fathom trying out.
+They will like the idea of InnerSource in theory, but in practice they have never seen it work.
+It sounds like too much effort in the short run to fathom trying out,
+especially in the face of the very real upcoming deadlines.
 
 # Takeaways
 
