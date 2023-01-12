@@ -8,19 +8,17 @@ _What is the title of your content?_
 
 # Target Audience
 
-_Who is the intended recipient for your remarks?_
-_It may be just a subset of those that are actually listening to you._
-_What is important to your target audience?_
-_Be as specific as possible, as it will help you to focus and streamline your content._
+WellSky Engineers and Engineering Leaders.
+They will like the idea of InnerSource in theory, but in practice they have never seen it work and it sounds like too much effort in the short run to fathom trying out.
 
 # Takeaways
 
-_What do you want to change in your audience as a result of your remarks?_
-_While increased understanding is a possibility, your content will be stronger if part of the takeaway is some change in behavior that you'd like to see in your audience members._
+* InnerSource works at IBM, even though they have similar challenges to us.
+* I would like to see InnerSource work at WellSky.
 
 # Time
 
-_How much time do you have?_
+90min
 
 # Abstract
 
@@ -43,7 +41,3 @@ _This section should be about a paragraph in length and sufficient for anyone to
 
 _Readers of this outline should be able to understand how you're going to go about presenting your content._
 _It shouldn't be any longer than one screen of vertical text._
-
-- - -
-
-This template also available at https://github.com/rrrutledge/talks/blob/master/outline-template.md
